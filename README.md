@@ -1,0 +1,2 @@
+# naitik
+first git repo
